@@ -1,0 +1,8 @@
+{
+  "name": "Sistema de Cobro Coactivo",
+  "description": "Una aplicación para gestionar y visualizar registros de cobro coactivo con acceso administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
